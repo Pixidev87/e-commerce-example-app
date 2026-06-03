@@ -1,0 +1,1 @@
+<a href="{{ route('admin.orders.show', $order->id) }}" class="btn btn-sm btn-info" title="Megtekintés">Megtekintés</a>
